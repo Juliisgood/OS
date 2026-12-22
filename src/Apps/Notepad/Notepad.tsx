@@ -44,14 +44,20 @@ const Notepad = () => {
 
     return (
         <div className="Notepad">
-            <button className="Notepad-Create" onClick={createNote}>+ create note</button>
-            <p>Your Notes</p>
+            <h4 className="Notepad-Tem-Text">Start with template</h4>
+            <div className="Notepad-Templates">
+                <button className="Notepad-Create" onClick={createNote}>+ create note</button>
+                <button className="Notepad-Template-Card" onClick={createNote}>To do list</button>
+                <button className="Notepad-Template-Card" onClick={createNote}>Bucket List</button>
+            </div>
+
+
 
             <div className="Notepad-Cards">
                 {notes.map((note) => (
                     <button className="Notepad-Card" key={note.id} onClick={() => setOpened(note)}>
-                        <h4>{note.title}</h4>
-                        <p>{note.text}</p>
+                        <h4>{note.title.slice(0, 50)}</h4>
+                        <p>{note.text.slice(0, 100)}</p>
                     </button>
                 ))}
             </div>
