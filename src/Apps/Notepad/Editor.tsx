@@ -4,7 +4,7 @@ import type {Block} from '@blocknote/core'
 import type { Note } from "../../Database/db"
 
 
-import '@blocknote/core/font/inter.css'
+import '@blocknote/core/fonts/inter.css'
 import '@blocknote/mantine/style.css'
 
 type EditorProps = {

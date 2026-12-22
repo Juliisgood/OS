@@ -6,7 +6,7 @@ export type Note = {
     id:string
     title:string
     text:string
-    blocks:Block[]
+    blocks?:Block[]
 }
 
 

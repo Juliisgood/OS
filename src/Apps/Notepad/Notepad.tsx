@@ -1,6 +1,5 @@
 import { useState } from "react"
 import useNotes from "./useNotes"
-import { title } from "node:process"
 import type { Note } from "../../Database/db"
 import Editor from "./Editor"
 
@@ -16,7 +15,7 @@ const Notepad = () => {
             id: crypto.randomUUID(),
             title: 'Untitled',
             text: '',
-        }),
+        })
     }
 
     const updateNote = (note: Note) => {
@@ -42,6 +41,9 @@ const Notepad = () => {
         <div className="Notepad">
             <button onClick={createNote}>+ create note</button>
             <p>Your Notes</p>
+            {notes.map((note) => (
+                <button key={note.id} onClick={() => setOpened(note)}>{note.title}</button>
+            ))}
         </div>
     )
 }
