@@ -9,6 +9,7 @@ export type Note = {
     blocks:Block[]
 }
 
+
 const db = new Dexie('webOS') as Dexie & {
     notes: EntityTable<Note, 'id'>
 }

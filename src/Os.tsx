@@ -2,7 +2,7 @@ import TaskBar from "./Component/TaskBar/Taskbar"
 import Wallpaper from "./Component/Wallpaper/Wallpaper"
 import Window from "./Component/Window/Window"
 
-import useAppManager from '../Manager/useAppManager'
+import useAppManager from './Manager/useAppManager'
 
 function Os() {
 
