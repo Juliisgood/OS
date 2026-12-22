@@ -1,9 +1,17 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import './Window.css'
 import useDrag from './useDrag'
 
+type WindowProps = {
+    title:string
+    children: ReactNode
+    close: () => void
+    minimized: boolean
+    minimize: () => void
 
-const Window = ({ title, childern, close, minimize, minimized }) => {
+}
+
+const Window = ({ title, childern, close, minimize, minimized }: WindowProps) => {
 
     const [maximized, setMaximized] = useState(false)
 
