@@ -2,8 +2,10 @@ import { useState } from "react"
 import useNotes from "./useNotes"
 import type { Note } from "../../Database/db"
 import Editor from "./Editor"
-
 import './Notepad.css'
+import template from "./templates"
+import type { Template } from "./templates"
+
 
 const Notepad = () => {
 
@@ -11,14 +13,14 @@ const Notepad = () => {
 
     const [opened, setOpened] = useState<Note | null>(null)
 
-    const createNote = () => {
+    const createNote = (template?: Template) => {
         setOpened({
             id: crypto.randomUUID(),
-            title: 'Untitled',
-            text: '',
+            title: template?.title || 'Untitled',
+            text: template?.text ||'',
+            blocks:structuredClone(template?.blocks)
         })
     }
-
 
 
     const updateNote = (note: Note) => {
@@ -46,9 +48,13 @@ const Notepad = () => {
         <div className="Notepad">
             <h4 className="Notepad-Tem-Text">Start with template</h4>
             <div className="Notepad-Templates">
-                <button className="Notepad-Create" onClick={createNote}>+ create note</button>
-                <button className="Notepad-Template-Card" onClick={createNote}>To do list</button>
-                <button className="Notepad-Template-Card" onClick={createNote}>Bucket List</button>
+                <button className="Notepad-Create" onClick={() => createNote()}>+ create note</button>
+                {template.map((tem) => (
+                    <button className="Notepad-Template-Card" key={tem.title} onClick={() => createNote(tem)}>
+                        <h4>{tem.title}</h4>
+                        <p>{tem.text}</p>
+                    </button>
+                ))}
             </div>
 
 

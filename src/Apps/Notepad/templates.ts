@@ -12,7 +12,7 @@ const template: Template[] = [
         title: "To Do List",
         text:'Task for today',
         blocks:[
-            {type: 'heading', content: 'Today'},
+            {type: 'paragraph', content: 'Today'},
             {type: 'checkListItem', content: 'First task'},
             {type: 'checkListItem', content:'Second task'},
             {type:'checkListItem', content:'Third task'}
@@ -68,5 +68,28 @@ const template: Template[] = [
             {type:'checkListItem', content:'Start the project'},
             {type:'checkListItem', content:'Build the first verision'}
         ]
+    },
+
+    {
+        title:'Weekly Planner',
+        text:'Plan your week',
+        blocks:[
+            {type:'heading', content:'Monday'},
+            {type:'checkListItem', content:''},
+            {type:'heading', content:'Tuesday'},
+            {type:'checkListItem', content:''},
+            {type:'heading', content:'Wednesday'},
+            {type:'checkListItem', content:''},
+            {type:'heading', content:'Thursday'},
+            {type:'checkListItem', content:''},
+            {type:'heading', content:'Friday'},
+            {type:'checkListItem', content:''},
+            {type:'heading', content:'Weekedn'},
+            {type:'checkListItem', content:''},
+            
+        ]
     }
 ]
+
+
+export default template
