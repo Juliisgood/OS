@@ -13,7 +13,7 @@ const Notepad = () => {
     const [opened, setOpened] = useState<number | null>(null)
 
     const createNote = (title: string, text: string) => {
-        setNotes([...notes, {title, text}])
+        // setNotes([...notes, {title, text}])1
         setOpened(notes.length)
     }
 
