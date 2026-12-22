@@ -64,10 +64,11 @@
 .Maximized{
     top: 65px;
     left: 0;
-    width: 100% !important;
-    height: calc(100% - 65px) !important;
+    width: calc(100% - 20px) !important;
+    height: calc(100% - 85px) !important;
     border-radius: 0px;
     resize: none;
+    margin: 10px;
 }
 
 

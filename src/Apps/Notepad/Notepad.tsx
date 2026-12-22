@@ -52,7 +52,7 @@ const Notepad = () => {
             </div>
 
 
-
+            <h4 className="Notepad-Card-Text">Your Notes</h4>
             <div className="Notepad-Cards">
                 {notes.map((note) => (
                     <button className="Notepad-Card" key={note.id} onClick={() => setOpened(note)}>
