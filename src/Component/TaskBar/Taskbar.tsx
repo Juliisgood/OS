@@ -7,8 +7,9 @@ const TaskBar = () => {
     return(
         <div className="Taskbar">
             <img src={window11Logo} alt="" height={40} />
-            <input type="text" />
+            <input type="text" placeholder='Search anything' />
             <img src={notepadLogo} alt="" height={40} />
+            <img src="" alt="" />
             <img src="" alt="" />
             <img src="" alt="" />
         </div>

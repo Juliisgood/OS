@@ -1,0 +1,45 @@
+.Window{
+    position: absolute;
+    top: 20%;
+    left: 25%;
+    width: 600px;
+    height: 400px;
+    min-width: 250px;
+    min-height: 150px;
+    background-color: red;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px #0003;
+    display: flex;
+    flex-direction: column;
+    resize: both;
+    overflow: both;
+}
+
+.Window-Header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f3f3f3;
+    padding-left: 12px;
+    user-select: none;
+}
+
+
+.Window-Header-Buttons{
+    display: flex;
+}
+
+.Window-Header-Buttons button{
+    width: 45px;
+    height: 35px;
+    border: none;
+    background-color: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.WindowContent{
+    flex: 1;
+    min-width: 0;
+    overflow: auto;
+}

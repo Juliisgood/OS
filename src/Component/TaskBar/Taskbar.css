@@ -21,3 +21,12 @@
     font-weight: 500;
     font-family: sans-serif;
 }
+
+.Taskbar img{
+    transition: 250ms;
+    cursor: pointer;
+}
+
+.Taskbar img:hover{
+    transform: scale(0.95);
+}
