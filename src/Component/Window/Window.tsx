@@ -11,7 +11,7 @@ type WindowProps = {
 
 }
 
-const Window = ({ title, childern, close, minimize, minimized }: WindowProps) => {
+const Window = ({ title, children, close, minimize, minimized }: WindowProps) => {
 
     const [maximized, setMaximized] = useState(false)
 
@@ -33,9 +33,11 @@ const Window = ({ title, childern, close, minimize, minimized }: WindowProps) =>
                     <button onClick={close}>X</button>
                 </div>
             </div>
-            <div className='WindowContent'></div>
+            <div className='WindowContent'>{children}</div>
         </div>
     )
 }
+
+
 
 export default Window
