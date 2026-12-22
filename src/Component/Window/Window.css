@@ -12,8 +12,10 @@
     display: flex;
     flex-direction: column;
     resize: both;
-    overflow: both;
+    overflow: hidden;
 }
+
+
 
 .Window-Header{
     display: flex;
@@ -42,4 +44,13 @@
     flex: 1;
     min-width: 0;
     overflow: auto;
+}
+
+.Maximized{
+    top: 65px;
+    left: 0;
+    width: 100% !important;
+    height: calc(100% - 65px) !important;
+    border-radius: 0px;
+    resize: none;
 }

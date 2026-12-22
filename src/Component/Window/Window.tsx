@@ -1,19 +1,27 @@
 import { useState } from 'react'
 import './Window.css'
+import useDrag from './useDrag'
 
 
-const Window = ({title, childern, close, minimize, minimized}) => {
+const Window = ({ title, childern, close, minimize, minimized }) => {
 
     const [maximized, setMaximized] = useState(false)
 
-    return(
-        <div style={{display:minimized ? 'none' : undefined}} className={`Window ${maximized ? 'Maximized' : ''}`}>
-            <div className='Window-Header'>
+    const { postion, startDrag, moveDrag, stopDrag } = useDrag(maximized)
+
+    return (
+        <div style={{
+            display: minimized ? 'none' : undefined,
+            top: maximized ? undefined : postion.y,
+            left:maximized ?undefined : postion.x 
+        }}
+            className={`Window ${maximized ? 'Maximized' : ''}`}>
+            <div className='Window-Header' onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={stopDrag} onLostPointerCapture={stopDrag}>
                 <p>{title}</p>
 
                 <div className='Window-Header-Buttons'>
                     <button onClick={minimize}>-</button>
-                    <button onClick={() => setMaximized(!maximized)}>{maximized ? 'O': 'o'}</button>
+                    <button onClick={() => setMaximized(!maximized)}>{maximized ? 'O' : 'o'}</button>
                     <button onClick={close}>X</button>
                 </div>
             </div>
