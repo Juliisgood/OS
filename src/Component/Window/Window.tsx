@@ -28,9 +28,9 @@ const Window = ({ title, children, close, minimize, minimized }: WindowProps) =>
                 <p>{title}</p>
 
                 <div className='Window-Header-Buttons'>
-                    <button onClick={minimize}>-</button>
-                    <button onClick={() => setMaximized(!maximized)}>{maximized ? 'O' : 'o'}</button>
-                    <button onClick={close}>X</button>
+                    <button className='Window-Header-Buttons-Minimize' onClick={minimize}>-</button>
+                    <button className='Window-Header-Buttons-Maximize' onClick={() => setMaximized(!maximized)}>{maximized ? 'O' : 'o'}</button>
+                    <button className='Window-Header-Buttons-Close' onClick={close}>X</button>
                 </div>
             </div>
             <div className='WindowContent'>{children}</div>

@@ -13,18 +13,11 @@ function Os() {
     <div className="Os">
       <Wallpaper />
       <TaskBar openApp={openApp} />
-
-      {/* {apps.map(app => {
-        const appInfo = appList.find(item => item.name === app.name)
-
-        if(!appInfo)
-
-      })} */}
-
+      
       {apps.map((app) => {
         const appInfo = appList.find(item => item.name === app.name)
 
-        if(appInfo) return null
+        if(!appInfo) return null
 
         const App = appInfo.component
 

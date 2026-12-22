@@ -1,0 +1,61 @@
+.Notepad{
+    padding: 10px;
+}
+
+.Notepad-Create{
+    padding: 10px;
+    border: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(213, 1, 255);
+    margin-bottom: 50px;
+    border-radius: 100px;
+    outline: 2px blueviolet solid;
+    cursor: pointer;
+    display: flex;
+    align-items: end;
+    align-self: flex-end;
+    justify-self: end;
+    float: right;
+}
+
+.Notepad-Cards{
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+
+.Notepad-Card{
+    background-color: white;
+    border: none;
+    padding: 20px;
+    text-align: start;
+}
+
+
+.Notepad-Editor-Header{
+    background-color: rgb(204, 204, 204);
+    padding: 5px;
+    display: flex;
+    gap: 10px;
+}
+
+.Notepad-Editor-Header-Button{
+    padding: 10px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+
+}
+
+.Notepad-Editor-Header-Input{
+    border-radius: 100px;
+    padding: 10px;
+    border: 2px rgb(187, 187, 187) solid;
+}
+
+.Editor, .bn-block-outer{
+    height: 100vh !important;
+    /* background-color: red !important; */
+    border-radius: none !important;
+}

@@ -2,7 +2,7 @@ import { useCreateBlockNote } from "@blocknote/react"
 import { BlockNoteView } from "@blocknote/mantine"
 import type {Block} from '@blocknote/core'
 import type { Note } from "../../Database/db"
-
+import './Notepad.css'
 
 import '@blocknote/core/fonts/inter.css'
 import '@blocknote/mantine/style.css'
@@ -23,7 +23,7 @@ const Editor = ({note, onChange}: EditorProps) => {
     })
 
     return(
-        <BlockNoteView editor={editor} theme='light' onChange={() => onChange(editor.document, editor.blocksToMarkdownLossy())} />
+        <BlockNoteView editor={editor} className="Editor" theme='light' onChange={() => onChange(editor.document, editor.blocksToMarkdownLossy())} />
     )
 }
 
