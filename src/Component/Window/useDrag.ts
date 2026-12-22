@@ -22,6 +22,8 @@ const useDrag = (maximized: boolean) => {
 
     }
 
+    
+
     const moveDrag = (event) => {
         if(!dragging.current) return
 
