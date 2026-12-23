@@ -1,20 +1,26 @@
 ![Web OS Screenshot](./Screenshot%202026-12-23%20at%2013-08-47%20vite-project.png)
 
-## OS
+## SUPER AWESOME WEB PROJECT!!! 
 
-Run os 
+Hey this is a web based oprating sys - 
+Apps :- 
+a cool all in one notepad,
+A powerful calculator (10-15 A.I use to fix bugs in bulding calculator more accurate as it gives wrong outpul in float numbers) 
 
-## Features
+and more comming soon
 
-- Draggable and resizable windows
-- Minimize, maximize and close applications
-- Taskbar and app launcher
-- Notepad with editable blocks and prebuilt templates
-- Calculator
-- Local data storage using IndexedDB
-- Custom window sizes for each application
 
-## Built with
+### Ai declaration
+I get help from ai to help me solve a bug in calculator app, it really hard to build accurate calculator app in JavaScript
+
+
+### Do much to do
+
+Notepad app is higly customizable (Thanks to BlockNote)
+It save your data in local so no one can read you personal thingy
+
+
+### Built with
 
 - React
 - TypeScript
@@ -22,15 +28,24 @@ Run os
 - Dexie.js
 - BlockNote
 
-## Run locally
+### wants to run locally?
 
-Clone the repository, then run:
+step 1 - Clone the repo and install and dep
+
+step 2 - open root folder in CMD and run command bleow
 
 ```bash
 npm install
+```
+
+
+```bash
 npm run dev
 ```
 
-## What's next?
+## Build and preview
 
-I'm still working on this project and plan to add more applications, a file manager, and desktop customization.
+```bash
+npm run build
+npm run preview
+```
