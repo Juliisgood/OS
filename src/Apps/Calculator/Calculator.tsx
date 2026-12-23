@@ -9,7 +9,7 @@ const Calculator = () => {
 
     const button = [
         'AC', '⌫', '÷',
-        '7', '8', '9', 'x',
+        '7', '8', '9', '×',
         '4', '5', '6', '-',
         '1', '2', '3', '+',
         '0', '.', '='
@@ -19,7 +19,7 @@ const Calculator = () => {
         if (button === 'AC') clear()
         else if (button === '⌫') backspace()
         else if (button === '=') equals()
-        else if (['+', '-', 'x', '+'].includes(button)) {
+        else if (['+', '-', '×', '÷'].includes(button)) {
             chooseOperator(button)
         }else addNumber(button)
 

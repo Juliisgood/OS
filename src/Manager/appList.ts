@@ -1,6 +1,8 @@
 import notepadLogo from '../assets/navbar/Notepad_Win11.svg'
 import Notepad from '../Apps/Notepad/Notepad'
-import CalLogo from '../assets/navbar/9177976.png'
+// import CalLogo from '../assets/navbar/9177976.png'
+import calculatorIcons from '../assets/navbar/9177976.png'
+import Calculator from '../Apps/Calculator/Calculator'
 
 const appList = [
     {
@@ -11,8 +13,8 @@ const appList = [
 
     {
         name:'Calculator',
-        icons: CalLogo,
-        component: Notepad
+        icon: calculatorIcons,
+        component: Calculator
     }
 ]
 

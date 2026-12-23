@@ -3,7 +3,7 @@
 }
 
 .Notepad-Tem-Text {
-    font-family: sans-serif;
+    font-family: "Google Sans", sans-serif;
     font-weight: 500;
 }
 
@@ -16,35 +16,46 @@
     padding: 10px;
     border-radius: 10px;
     overflow: scroll;
+    
 }
 
 .Notepad-Create {
     border: none;
     color: rgb(31, 31, 31);
-    background-color: rgb(225, 201, 255);
+    background-color: rgb(255, 255, 255);
     cursor: pointer;
-    height: 100px;
+    /* height: 100px; */
     width: 200px;
     border-radius: 10px;
+    font-size: 20px;
     flex-shrink: 0;
+    font-family: "Google Sans", sans-serif;
 }
 
 
 
 .Notepad-Template-Card {
-    height: 100px;
-    width: 200px;
+    height: 180px;
+    width: 150px;
     flex-shrink: 0;
     background-color: white;
     border: none;
     border-radius: 10px;
+    font-family: "Google Sans", sans-serif;
+    font-size: 18px;
+   
 }
+
+.Notepad-Template-Card h4{
+ font-weight: 300 !important;
+}
+
 
 
 .Notepad-Card-Text {
     margin-top: 50px;
-    font-family: sans-serif;
     font-weight: 500;
+    font-family: "Google Sans", sans-serif;
 }
 
 .Notepad-Cards {
@@ -66,6 +77,7 @@
     text-align: start;
     cursor: pointer;
     border-radius: 10px;
+    font-family: "Google Sans", sans-serif;
 }
 
 .Notepad-Card:hover {
