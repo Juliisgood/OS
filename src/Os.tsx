@@ -1,3 +1,4 @@
+import Desktop from "./Component/Desktop/Desktop"
 import TaskBar from "./Component/TaskBar/Taskbar"
 import Wallpaper from "./Component/Wallpaper/Wallpaper"
 import Window from "./Component/Window/Window"
@@ -13,6 +14,7 @@ function Os() {
     <div className="Os">
       <Wallpaper />
       <TaskBar openApp={openApp} />
+      <Desktop openApp={openApp}  />
       
       {apps.map((app) => {
         const appInfo = appList.find(item => item.name === app.name)
@@ -22,7 +24,7 @@ function Os() {
         const App = appInfo.component
 
         return(
-          <Window key={app.name} title={app.name} minimized={app.minimized} close={() => closeApp(app.name)} minimize={() => minimizeApp(app.name)}><App/></Window>
+          <Window height={appInfo.height} width={appInfo.width} key={app.name} title={app.name} minimized={app.minimized} close={() => closeApp(app.name)} minimize={() => minimizeApp(app.name)}><App/></Window>
         )
       })}
 

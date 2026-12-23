@@ -11,7 +11,7 @@ const TaskBar = ({ openApp }: TaskBarProps) => {
     return (
         <div className="Taskbar">
             <img src={window11Logo} alt="" height={40} />
-            <input type="text" placeholder='Search anything' />
+            <input type="text" placeholder='Search (in dev)' />
             {appList.map((apps) => (
                 <img key={apps.name} src={apps.icon} alt={apps.name} height={40} onClick={() => openApp(apps.name)} />
             ))}

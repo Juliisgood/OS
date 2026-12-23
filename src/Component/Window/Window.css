@@ -75,6 +75,7 @@
     border-radius: 0px;
     resize: none;
     margin: 10px;
+    z-index: 999;
 }
 
 

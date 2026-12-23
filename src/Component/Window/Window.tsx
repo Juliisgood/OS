@@ -8,10 +8,12 @@ type WindowProps = {
     close: () => void
     minimized: boolean
     minimize: () => void
+    height?: number
+    width?: number
 
 }
 
-const Window = ({ title, children, close, minimize, minimized }: WindowProps) => {
+const Window = ({ title, children, close, minimize, minimized, height, width }: WindowProps) => {
 
     const [maximized, setMaximized] = useState(false)
 
@@ -21,7 +23,9 @@ const Window = ({ title, children, close, minimize, minimized }: WindowProps) =>
         <div style={{
             display: minimized ? 'none' : undefined,
             top: maximized ? undefined : postion.y,
-            left:maximized ?undefined : postion.x 
+            left:maximized ?undefined : postion.x,
+            height:height,
+            width:width
         }}
             className={`Window ${maximized ? 'Maximized' : ''}`}>
             <div className='Window-Header' onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={stopDrag} onLostPointerCapture={stopDrag}>

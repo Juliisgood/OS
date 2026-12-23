@@ -8,13 +8,17 @@ const appList = [
     {
         name:"Notepad",
         icon: notepadLogo,
-        component: Notepad
+        component: Notepad,
+        height:650,
+        width:1080
     },
 
     {
         name:'Calculator',
         icon: calculatorIcons,
-        component: Calculator
+        component: Calculator,
+        height:650,
+        width:400
     }
 ]
 
