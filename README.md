@@ -1,8 +1,8 @@
 ![Web OS Screenshot](./Screenshot%202026-12-23%20at%2013-08-47%20vite-project.png)
 
-# Web OS
+## OS
 
-A simple desktop environment that runs inside your browser.
+Run os 
 
 ## Features
 
