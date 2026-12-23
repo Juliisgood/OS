@@ -4,7 +4,7 @@ import './Calculator.css'
 
 const Calculator = () => {
 
-    const { addNumber, backspace, chooseOperator, clear, display, equals, expression } = useCalculator()
+    const { addNumber, backspace, chooseOperator, clear, equals, expression } = useCalculator()
 
 
     const button = [

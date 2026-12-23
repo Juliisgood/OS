@@ -1,5 +1,4 @@
 import './Taskbar.css'
-import notepadLogo from '../../assets/navbar/Notepad_Win11.svg'
 import window11Logo from '../../assets/navbar/Windows_11_icon.png'
 import appList from '../../Manager/appList'
 

@@ -7,7 +7,7 @@ const useDrag = (maximized: boolean) => {
     const dragging = useRef(false)
     const offset = useRef({x: 0, y:0})
 
-    const startDrag = (event) => {
+    const startDrag = (event: any) => {
         if(maximized) return
         if((event.target).closest('button')) return
 
@@ -24,7 +24,7 @@ const useDrag = (maximized: boolean) => {
 
     
 
-    const moveDrag = (event) => {
+    const moveDrag = (event: any) => {
         if(!dragging.current) return
 
         setPostion({

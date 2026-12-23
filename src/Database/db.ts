@@ -1,6 +1,5 @@
 import Dexie from "dexie";
 import type { EntityTable } from "dexie";
-import type { Block } from "@blocknote/core";
 import type { PartialBlock } from "@blocknote/core";
 
 
