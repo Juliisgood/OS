@@ -60,7 +60,12 @@
     flex: 1;
     min-width: 0;
     overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cd27ff transparent;
 }
+
+
+
 
 .Maximized{
     top: 65px;

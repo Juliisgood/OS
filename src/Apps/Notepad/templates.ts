@@ -2,6 +2,7 @@ import type { PartialBlock } from "@blocknote/core"
 
 
 export type Template = {
+    id:string
     title: string
     text: string
     blocks?:PartialBlock[]
@@ -9,6 +10,7 @@ export type Template = {
 
 const template: Template[] = [
     {
+        id:'Notepad-Template-Card-1',
         title: "To Do List",
         text:'Task for today',
         blocks:[
@@ -20,6 +22,7 @@ const template: Template[] = [
     },
 
     {
+        id:'Notepad-Template-Card-2',
         title:"Bucket List",
         text:'Thing i want to do',
         blocks:[
@@ -31,6 +34,7 @@ const template: Template[] = [
     },
 
     {
+        id:'Notepad-Template-Card-3',
         title:"Study Notes",
         text:'Subject, key concept and quation',
         blocks:[
@@ -44,6 +48,7 @@ const template: Template[] = [
     },
 
     {
+        id:'Notepad-Template-Card-4',
         title:'Daily Journal',
         text:'About about you day',
         blocks:[
@@ -57,6 +62,7 @@ const template: Template[] = [
     },
 
     {
+        id:'Notepad-Template-Card-5',
         title:'Project plan',
         text:'Plan your next project',
         blocks:[
@@ -71,6 +77,7 @@ const template: Template[] = [
     },
 
     {
+        id:'Notepad-Template-Card-6',
         title:'Weekly Planner',
         text:'Plan your week',
         blocks:[

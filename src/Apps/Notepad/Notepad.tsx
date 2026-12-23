@@ -48,11 +48,13 @@ const Notepad = () => {
         <div className="Notepad">
             <h4 className="Notepad-Tem-Text">Start a new note</h4>
             <div className="Notepad-Templates">
-                <button className="Notepad-Create" onClick={() => createNote()}>+ create note</button>
+                <button className="Notepad-Create" onClick={() => createNote()}>
+                    <h1>+</h1>
+                    <p>Start new note</p>
+                </button>
                 {template.map((tem) => (
-                    <button className="Notepad-Template-Card" key={tem.title} onClick={() => createNote(tem)}>
+                    <button className={`Notepad-Template-Card ${tem.id}`} key={tem.id} onClick={() => createNote(tem)}>
                         <h4 >{tem.title}</h4>
-                        {/* <p>{tem.text}</p> */}
                     </button>
                 ))}
             </div>

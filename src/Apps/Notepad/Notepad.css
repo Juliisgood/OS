@@ -4,19 +4,21 @@
 
 .Notepad-Tem-Text {
     font-family: "Google Sans", sans-serif;
-    font-weight: 500;
+    font-weight: 400;
+    font-size: 20px;
 }
 
 .Notepad-Templates {
     display: flex;
     flex-wrap: nowrap;
     gap: 10px;
-    background-color: whitesmoke;
+    background-color: rgb(247, 248, 255);
     margin-top: 15px;
     padding: 10px;
     border-radius: 10px;
     overflow: scroll;
-    
+    scrollbar-width: thin;
+    scrollbar-color: #ff2793 transparent;
 }
 
 .Notepad-Create {
@@ -27,9 +29,17 @@
     /* height: 100px; */
     width: 200px;
     border-radius: 10px;
-    font-size: 20px;
+    font-size: 15px;
     flex-shrink: 0;
     font-family: "Google Sans", sans-serif;
+}
+
+.Notepad-Create:hover {
+    outline: 2px rgb(224, 224, 224) solid;
+}
+
+.Notepad-Create h1 {
+    font-size: 30px;
 }
 
 
@@ -38,51 +48,89 @@
     height: 180px;
     width: 150px;
     flex-shrink: 0;
-    background-color: white;
     border: none;
     border-radius: 10px;
     font-family: "Google Sans", sans-serif;
     font-size: 18px;
-   
+    cursor: pointer;
+
 }
 
-.Notepad-Template-Card h4{
- font-weight: 300 !important;
+.Notepad-Template-Card:hover {
+    outline: 2px gold solid;
+}
+
+.Notepad-Template-Card-1 {
+    background-color: rgb(255, 239, 170);
+}
+
+.Notepad-Template-Card-2 {
+    background-color: rgb(176, 170, 255);
+}
+
+.Notepad-Template-Card-3 {
+    background-color: rgb(255, 197, 170);
+}
+
+.Notepad-Template-Card-4 {
+    background-color: rgb(179, 170, 255);
+}
+
+.Notepad-Template-Card-5 {
+    background-color: rgb(238, 170, 255);
+}
+
+.Notepad-Template-Card-6 {
+    background-color: rgb(177, 255, 170);
+}
+
+.Notepad-Template-Card h4 {
+    font-weight: 300 !important;
 }
 
 
 
 .Notepad-Card-Text {
     margin-top: 50px;
-    font-weight: 500;
+    font-weight: 400;
     font-family: "Google Sans", sans-serif;
+    font-size: 20px;
 }
 
 .Notepad-Cards {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+    gap: 10px;
     margin-top: 10px;
     width: 100% !important;
-    background-color: whitesmoke;
+    background-color: rgb(226, 224, 255);
     padding: 10px;
     border-radius: 10px;
+    
 }
 
 
 .Notepad-Card {
     background-color: rgb(255, 255, 255);
+    
     border: none;
     padding: 20px;
     text-align: start;
+    display: flex;
+    flex-direction: column;
     cursor: pointer;
     border-radius: 10px;
     font-family: "Google Sans", sans-serif;
+    height: 200px;
+    gap: 10px;
+}
+
+.Notepad-Card h4{
+    font-size: 16px;
 }
 
 .Notepad-Card:hover {
-    outline: 2px rgb(204, 204, 204) solid;
-    border-radius: 10px;
+     box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
 }
 
 
