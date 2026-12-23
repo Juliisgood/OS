@@ -5,7 +5,7 @@
 Hey this is a web based oprating sys - 
 Apps :- 
 a cool all in one notepad,
-A powerful calculator (10-15 A.I use to fix bugs in bulding calculator more accurate as it gives wrong outpul in float numbers) 
+A powerful calculator (10-15 A.I use to fix bugs in building calculator more accurate as it gives wrong outpul in float numbers) 
 
 and more comming soon
 
