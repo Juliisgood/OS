@@ -5,34 +5,53 @@
     max-width: 450px;
     margin: auto;
     padding: 12px;
-    box-sizing: border-box;
-    gap: 12px;
 }
 
 .Calculator-Display{
-    background-color: aqua;
+    background-color: whitesmoke;
+    font-family: 'google sans';
     padding: 20px;
-    border-radius: 8px;
-    font-size: 32px;
+    font-size: 42px;
     text-align: right;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+    font-weight: 600;
 }
 
 .Calculator-Buttons{
     display: grid;
     grid-template-columns: repeat(4,1fr);
-    gap: 8px;
+    /* gap: 8px; */
     flex: 1;
 
 }
 
 .Calculator-Buttons button{
     border: none;
-    border-radius: 8px;
-    background-color: whitesmoke;
-    font-size: 20px;
+    /* border-radius: 8px; */
+    background-color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: 500;
     cursor: pointer;
+    border: .8px rgb(235, 235, 235) solid;
+   /* box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px; */
 }
 
+.Calculator-Buttons button:hover{
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+
+
+.Calculator-Buttons .Wide {
+    grid-column: span 2;
+    background-color: rgb(255, 235, 209);
+}
+
+
+.Calculator-Buttons .Wide-Equal{
+     grid-column: span 2;
+     background-color: rgb(61, 61, 255);
+     color: white;
+     
+}

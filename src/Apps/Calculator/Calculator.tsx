@@ -4,7 +4,7 @@ import './Calculator.css'
 
 const Calculator = () => {
 
-    const { addNumber, backspace, chooseOperator, clear, display, equals } = useCalculator()
+    const { addNumber, backspace, chooseOperator, clear, display, equals, expression } = useCalculator()
 
 
     const button = [
@@ -28,11 +28,11 @@ const Calculator = () => {
     return (
         <div className="Calculator">
             <div className="Calculator-Display">
-                {display}
+                {expression}
             </div>
             <div className="Calculator-Buttons">
                 {button.map(button => (
-                    <button onClick={() => handleClick(button)} key={button} className={button === 'AC' || button === '0' ? 'Wide' : ''}>{button}</button>
+                    <button onClick={() => handleClick(button)} key={button} className={button === 'AC' ? 'Wide' : button === '=' ? 'Wide-Equal' : ''}>{button}</button>
                 ))}
             </div>
         </div>

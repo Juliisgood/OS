@@ -76,7 +76,9 @@ const useCalculator = () => {
         }
     }
 
-    return {display, addNumber, chooseOperator, equals, clear, backspace}
+    const expression = operator ? `${firstNumberm} ${operator} ${newNumber ?  '' : display}` : display
+
+    return {display, addNumber, chooseOperator, equals, clear, backspace, expression}
 
 }
 
